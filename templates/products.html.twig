@@ -1,0 +1,11 @@
+{% extends "base.html.twig" %}
+{% block body %}
+<h1>Liste de produits</h1>
+{% for product in products %}
+    <div>
+    {{ product.name }}
+    <a href="/product/{{ product.id }}">Voir plus</a>
+    <a href="/product/{{ product.id }}/delete">Supprimer</a>
+    </div>
+{% endfor %}
+{% endblock %}
